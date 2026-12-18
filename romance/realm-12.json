@@ -1,0 +1,35 @@
+{
+  "id": "realm-12",
+  "realmId": 12,
+  "stages": [
+    "Mahati welcomes you onto a titan's knuckle. 'Come up. The dead are enormous here; their mistakes are easier to see from this height.'",
+    "You recover a stolen marrow-thought and discover it contains a lullaby rather than a prophecy. Mahati laughs until she cries, then asks you to keep the gentler truth safe.",
+    "A second thought proves the Ossuary Monks provoked the war that made this desert. Mahati has built her life on their kindness and their account of innocence.",
+    "She closes the marrow book. 'You stayed when the dead stopped being convenient.' Her hand cups your cheek with solemn tenderness.",
+    "Mahati sets a heart-bone sliver in a ring. 'A reminder that even sacred histories deserve a second reading.'"
+  ],
+  "dilemma": {
+    "title": "The Marrow Confession",
+    "prompt": "Publishing the titan's memory would free descendants from a lie and destroy the moral authority holding the Ossuary order together.",
+    "choices": [
+      {
+        "id": "publish-memory",
+        "label": "Read the memory to every monastery",
+        "response": "Mahati reads the whole account, including her order's pride. The monasteries erupt, then begin returning stolen relics to the tribes they once displaced.",
+        "world": "Ossuary authority shrinks into shared stewardship. Former enemies enter the bone libraries as historians rather than prisoners.",
+        "pledge": "The pledge is spoken by two rival lineages. Mahati adds no defense for the dead who can no longer correct her.",
+        "rumor": "Tribal historians honor your courage; sheltered monks say you burned their home to satisfy a dead titan's accusation."
+      },
+      {
+        "id": "reform-silently",
+        "label": "Seal the record and reform the order privately",
+        "response": "You preserve the monasteries while Mahati changes every practice the memory condemns. Restitution arrives disguised as routine charity.",
+        "world": "The desert tribes receive land and relics without an apology they could use to justify renewed war. Mahati knows reconciliation is real and incomplete.",
+        "pledge": "The public pledge sounds ancient and assured. In a private marrow chamber, Mahati speaks the names omitted from it.",
+        "rumor": "Monks praise your protection of peace; Marrow-Thieves claim you merely learned to hide truth more respectfully than they sell it."
+      }
+    ]
+  },
+  "scene": "Mahati closes the ossuary gate and removes her heavy bone mantle. 'The dead have enough of my evenings. Would you like this one?' Your yes brings a gentle kiss that soon makes her laugh with happy surprise. She leads you into the warm lamplight and lowers it, leaving the ancient skull silent outside.",
+  "aftermath": "Mahati serves tea on an ordinary wooden tray. 'No relics before breakfast.' She touches the new ring and smiles at the small living comfort."
+}

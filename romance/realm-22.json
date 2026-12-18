@@ -1,0 +1,35 @@
+{
+  "id": "realm-22",
+  "realmId": 22,
+  "stages": [
+    "Maitri charges you one story to cross her bridge. When yours ends in failure rather than glory, she pays the return fare herself. 'Honest travelers are always welcome.'",
+    "You carry an insult back to its actual speaker instead of letting it become another city's grievance. Maitri watches a war dissolve into an awkward apology.",
+    "Her oldest friend authored the whispers. Arresting her protects both cities; letting her escape preserves a bond that taught Maitri loyalty before duty.",
+    "Maitri carves nothing for a moment and simply holds your hand. 'You never asked me to prove love by choosing an easy cruelty.'",
+    "She cuts your names into a removable bridge token. 'A bond need not wound the stone to be real.'"
+  ],
+  "dilemma": {
+    "title": "The Friend on the Other Bank",
+    "prompt": "Maitri's friend can face public justice or carry a binding peace offer into exile. One answer protects process; the other tests whether trust can survive betrayal.",
+    "choices": [
+      {
+        "id": "public-arrest",
+        "label": "Bring her before the bridge-moot",
+        "response": "Maitri arrests her friend and insists on a full hearing. The confession exposes the Sunderer network and the loneliness that made her vulnerable to it.",
+        "world": "Mitra ends the whisper campaign through open evidence. Maitri's friend serves as a cautionary witness under guard rather than vanishing into martyrdom.",
+        "pledge": "Both cities hear the pledge and the confession from the same bridge. Maitri stands between justice and friendship without pretending they coincide.",
+        "rumor": "Bridge families trust your fairness; prisoners wonder whether friendship with you always ends at the courtroom door."
+      },
+      {
+        "id": "exile-friend",
+        "label": "Let her carry peace into exile",
+        "response": "Maitri gives her friend the evidence and one night to leave. The Sunderer agents are exposed without their author facing either city.",
+        "world": "Mitra gains peace and a permanent unanswered question. Maitri remains keeper, though some citizens see her loyalty as a hidden breach in the bridge.",
+        "pledge": "The pledge crosses the bridge from two directions. A third voice answers from exile, heard only by Maitri.",
+        "rumor": "Exiles praise your faith in redemption; bridge guards ask which friends receive justice from you and which receive mercy."
+      }
+    ]
+  },
+  "scene": "Maitri lowers the lantern beside her narrow bedroll and asks if you would like to share its warmth. Your yes brings her close beneath the blanket. She kisses you as the bridge-bells sound, then laughs softly and draws the canvas closed against both watching cities.",
+  "aftermath": "Maitri saves you the warmest breakfast and the easiest place beside her. 'Home is getting inconveniently portable,' she says with a happy shrug."
+}

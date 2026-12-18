@@ -1,0 +1,35 @@
+{
+  "id": "realm-03",
+  "realmId": 3,
+  "stages": [
+    "Chandini offers a cup, then pulls it back. 'First tell me what you would never trade. I need to know what moonlight cannot buy from you.'",
+    "You help her rescue a shipment of unpolluted soma. She rewards you with a night of fishing, during which she catches nothing but your hand and seems entirely satisfied.",
+    "The last pure vat is promised to the renewal festival. A fever in the reed villages cannot wait for ceremony. Chandini, usually so playful, cannot make either need disappear.",
+    "She brings you two empty cups. 'One for what I thought I owed everyone. One for what I am allowed to want.' She kisses you when you choose to stay.",
+    "Chandini marks your shared tide on the distillery wall, beneath the oldest royal honors. 'Return because you wish to. That is the only vow water understands.'"
+  ],
+  "dilemma": {
+    "title": "The Last Pure Vat",
+    "prompt": "The festival sustains a frightened realm's hope; the fever patients need the same soma before dawn. Chandini must decide which form of care deserves the last reserve.",
+    "choices": [
+      {
+        "id": "heal-sick",
+        "label": "Use the soma for the fever villages",
+        "response": "Chandini opens the vat to the sick and faces an empty festival dais. You stay beside her as disappointment turns into a communal promise to rebuild the reserve.",
+        "world": "The fever breaks. The renewal festival becomes a workday of purification, with former patients tending the temple vats beside skeptical priestesses.",
+        "pledge": "Reed-village survivors carry the pledge cups. No royal witness attends, and Chandini prefers the company.",
+        "rumor": "The lake poor call you moon-blessed; ceremony keepers accuse you of valuing crisis over the traditions that hold a realm together."
+      },
+      {
+        "id": "keep-festival",
+        "label": "Preserve the festival; find another cure",
+        "response": "You guard the festival vat while Chandini attempts a dangerous shadow-cut antidote. It works, but she keeps the fever list folded against her heart.",
+        "world": "The festival renews public hope, and the villages survive on an imperfect substitute. Eclipse smugglers begin claiming their methods saved whom the temple would not.",
+        "pledge": "The pledge glows with festival light while a quieter memorial burns downstream. Chandini bows to both, refusing to call the outcome clean.",
+        "rumor": "Temple loyalists praise your long view; grieving families wonder how many acceptable losses fit inside your holy chalice."
+      }
+    ]
+  },
+  "scene": "On the quiet barge, Chandini sets every bottle beyond reach and takes your hands. 'Clear minds. Full hearts. Shall we?' Your yes draws her beneath the awning, where she kisses you with slow, moon-warm delight. The curtain closes on her soft laugh and your answering embrace.",
+  "aftermath": "Chandini brings clear water and breakfast to the deck. 'No enchantment in this cup.' She touches your wrist, smiling at the simple comfort of waking beside you."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "realm-14",
+  "realmId": 14,
+  "stages": [
+    "Rutu greets you with spring flowers, throws a winter snowball, then cries when both vanish in summer rain. 'You wanted consistency? I am consistently sincere.'",
+    "You spend a day listening instead of predicting which version of her will answer. By winter she trusts you with the fear that her changing mind makes love impossible.",
+    "Her mother, the Winter Queen, offers to stop the wheel and end the pain of change forever. Rutu sees relief in the proposal and life draining from the other quarters.",
+    "At the valley's center, Rutu holds your hand through all four seasons. 'You never asked me to be easier to understand.' She kisses you in flowers and snow.",
+    "She gives you a seed that changes without losing its name. 'I can become many things and still return to you.'"
+  ],
+  "dilemma": {
+    "title": "The Mother's Endless Winter",
+    "prompt": "An endless winter could stop decay, uncertainty, and the Wheel's recurring pain. Restoring the seasons preserves growth and the grief that comes with it.",
+    "choices": [
+      {
+        "id": "restore-wheel",
+        "label": "Restore the turning year",
+        "response": "You help Rutu restart the wheel. Her mother freezes the gate behind her, refusing to forgive the daughter who chose change over peace.",
+        "world": "Rtudhvaja's crops and migrations return. The Winter Court remains isolated, with Rutu sending letters her mother does not answer.",
+        "pledge": "The pledge passes through spring, summer, autumn, and winter before reaching Rutu. Every quarter witnesses a different part of her.",
+        "rumor": "Farmers bless the turning roads; Winter mourners say you forced suffering back into a world that might finally have escaped it."
+      },
+      {
+        "id": "grant-winter",
+        "label": "Let her mother hold one lasting winter",
+        "response": "Rutu permits the wheel to stop for one lifetime. The other quarters become memory while she stays to care for the mother who cannot bear change.",
+        "world": "The valley enters calm, beautiful suspension. No crops fail, no children grow older, and the other realms begin arguing whether Rtudhvaja still lives.",
+        "pledge": "The pledge freezes in midair until Rutu breathes on it. Her mother accepts the warmth only after seeing it does not melt her.",
+        "rumor": "The grieving call you merciful; travelers from living seasons fear you sold tomorrow for an unchanging present."
+      }
+    ]
+  },
+  "scene": "Rutu draws you into a tent at the meeting of the seasons and asks with sudden, disarming stillness whether you want to stay. Your yes brings her into your arms. She kisses you among warm petals and cool snow, attentive to every answer, then closes the tent flap on the turning valley.",
+  "aftermath": "Rutu wakes before you and does not move away. Spring touches her hair while winter lingers on the blanket. 'Still me. Still here,' she whispers happily."
+}

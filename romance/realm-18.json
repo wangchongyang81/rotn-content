@@ -1,0 +1,35 @@
+{
+  "id": "realm-18",
+  "realmId": 18,
+  "stages": [
+    "Vama shows you the healing pool and its price. 'Choose a memory you can live without. I will not decide what part of you is small enough to lose.'",
+    "You refuse treatment rather than surrender a painful promise. Vama honors the refusal and teaches you a slower remedy. 'Care begins with listening, not expertise.'",
+    "A refugee caravan needs healing only her memory of her sister can purchase. Vama offers it before anyone else can be charged, as if self-erasure were simply another duty.",
+    "You ask what she wants when no patient is present. She sets down her bowls and answers with a kiss, relieved to be a person rather than a remedy.",
+    "Vama gives you a vial of unpriced spring-water. 'Care without ownership. I am learning to accept it as well as offer it.'"
+  ],
+  "dilemma": {
+    "title": "What the Healer Keeps",
+    "prompt": "Vama can sacrifice her sister-memory for an immediate cure or refuse and ask the entire community to endure a slower healing with shared memories.",
+    "choices": [
+      {
+        "id": "offer-memory",
+        "label": "Accept her sacrifice for the refugees",
+        "response": "Vama gives the spring every detail of her sister. The refugees rise healed, and she keeps only their testimony that such a person once mattered.",
+        "world": "Vamadeva gains a healthy caravan and a healer who must be introduced to her own history. The Spring-Sisters begin recording sacrifices so no one is forgotten twice.",
+        "pledge": "The refugees carry Vama's sister's name to the pledge. Vama hears it as a beloved stranger's and weeps without knowing why.",
+        "rumor": "The healed call you blessed; ethicists ask why the realm still expects its kindest women to disappear for others."
+      },
+      {
+        "id": "share-cost",
+        "label": "Refuse and ask the community to share the cost",
+        "response": "You stop Vama's hand. Every villager offers one ordinary memory instead. The cure takes longer and leaves a mosaic of small losses no single person bears alone.",
+        "world": "The refugees survive, and Vama remembers her sister. Vamadeva's sacred economy changes: healing now requires communal consent rather than heroic self-destruction.",
+        "pledge": "Hundreds speak tiny memories into the pledge, creating a rite no priestess could perform alone.",
+        "rumor": "Vama's sister blesses your boundary; purists accuse you of weakening healing by distributing its sacred suffering."
+      }
+    ]
+  },
+  "scene": "Vama sets her healing bowls outside the private chamber and checks that you feel well, willing, and unhurried. Your yes draws her into a gentle kiss. Warm mineral rain taps the stones as she holds you close, attentive and affectionate, then leads you through the inner curtain.",
+  "aftermath": "Vama asks how you slept and simply listens. She accepts breakfast from your hands with a pleased, unpracticed smile. 'Care can come back to me too.'"
+}

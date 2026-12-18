@@ -1,0 +1,35 @@
+{
+  "id": "realm-08",
+  "realmId": 8,
+  "stages": [
+    "Prabha holds her lens to your chest and finds no recorded past. 'Excellent. For once, I get to know someone before the world tells me what to think.'",
+    "You defend an accused servant whose crystal memory was altered. Prabha shows you the private memory she uses to distinguish evidence from wishful thinking: her mentor teaching her mercy.",
+    "That same mentor cut the false memories. Publishing the proof will free the accused and make thousands doubt every judgment the mirrors ever recorded.",
+    "Prabha turns her mirror face-down. 'You saw that truth can heal and harm in the same hand.' She takes your hand instead of the lens.",
+    "She cuts a clear shard from her own recorded light. 'This one has no official meaning. Its only memory is that I chose to give it to you.'"
+  ],
+  "dilemma": {
+    "title": "The Warden's False Reflection",
+    "prompt": "Prabha's mentor is guilty. The proof can free innocents while destabilizing the public record, or remain sealed while a reformed mentor repairs the damage quietly.",
+    "choices": [
+      {
+        "id": "publish-proof",
+        "label": "Publish everything and rebuild public trust",
+        "response": "Prabha reads the evidence in open tribunal, including her own failure to see it. Innocents walk free; the Mirror-Wardens begin the humiliating work of review.",
+        "world": "Prabhasa loses confidence in flawless crystal and gains courts where memory is evidence rather than verdict. Prabha's mentor testifies against the Syndicate.",
+        "pledge": "The pledge reflects in a thousand imperfect mirrors, each showing a different witness instead of one authorized truth.",
+        "rumor": "The exonerated call you truthful; ordinary wardens fear you made every honest memory suspect to save a handful."
+      },
+      {
+        "id": "seal-memory",
+        "label": "Seal the mentor's record and demand secret restitution",
+        "response": "You let the public keep its mirror while Prabha destroys the mentor's power in private. The innocent are freed through forged orders she can never acknowledge.",
+        "world": "The courts remain calm, and the Syndicate collapses from within. Prabha alone carries the knowledge that stability now depends on a warden's useful lie.",
+        "pledge": "The official record shows a flawless pledge. Prabha's private shard shows her turning away from it, unable to enjoy the reflection.",
+        "rumor": "Citizens praise uninterrupted order; Prism dissidents suspect the offworlder learned to make darkness look exactly like light."
+      }
+    ]
+  },
+  "scene": "Prabha seals the records outside her chamber and removes her mirrored veil. 'Only us. Only if you want the same.' Your yes brings her into your arms. She kisses you with unguarded warmth, crystal light turning honey-soft around her bare shoulders as you both lower the final lamp.",
+  "aftermath": "Prabha opens no records with breakfast. She studies your sleepy expression with a wry, affectionate look. 'This memory is mine to keep without a witness.'"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "realm-24",
+  "realmId": 24,
+  "stages": [
+    "Sachi accuses you of trespassing, then shields you from her own lightning. 'You may be foolish. I have not decided you are expendable.'",
+    "You redirect a strike away from a lowland village rather than display your skill. Sachi watches the scorched earth and asks why sovereigns learn destruction before protection.",
+    "Her council orders a punitive drought against rebellious lowlands. Sachi signed the law as a young queen and now recognizes the villages her signatures were meant to frighten.",
+    "In the storm's eye, she removes her crown before kissing you. 'Here, I need not be invulnerable to be worthy of your respect.'",
+    "Sachi sets a storm-pearl in a simple circlet. 'No throne attached. Wear it only if you like what it reminds you of.'"
+  ],
+  "dilemma": {
+    "title": "The Crown's Dry Decree",
+    "prompt": "Defying the drought protects the lowlands and breaks royal command. Enforcing it preserves order and offers the council leverage for a negotiated peace.",
+    "choices": [
+      {
+        "id": "share-storm",
+        "label": "Break the dams and share the storm",
+        "response": "Sachi opens every dam before the council can stop her. Rain floods the lowlands, and she descends to hear grievances without her crown.",
+        "world": "Indra gains water and a constitutional storm-court with lowland voices. Royal hardliners leave Sachi's council to plot restoration.",
+        "pledge": "The pledge falls with rain on sovereign and rebel alike. Sachi lets a village elder speak before the throne.",
+        "rumor": "Lowlanders call you rain-bringer; royalists say you taught a queen to make necessity superior to lawful command."
+      },
+      {
+        "id": "hold-drought",
+        "label": "Hold the decree and force negotiation",
+        "response": "You enforce the drought while Sachi uses the mounting crisis to force reforms from both camps. The settlement succeeds after weeks of thirst.",
+        "world": "Indra gains a durable treaty and villages that distrust the rain because a crown once withheld it. Sachi's authority survives, changed and resented.",
+        "pledge": "The pledge releases the withheld storm at last. People cheer, then quietly count the wells that did not recover.",
+        "rumor": "Councilors praise your strategic patience; lowland children learn that your mercy arrives only after leverage is secured."
+      }
+    ]
+  },
+  "scene": "Sachi silences the thunder around her chamber and takes your hand without a royal command. 'Only if peace would please you too.' Your yes steadies her. She kisses you beneath silent lightning, fierce tenderness softening into laughter, and draws the chamber door closed.",
+  "aftermath": "Sachi wakes with no thunder anywhere and her head against your shoulder. She decides the morning council can wait for breakfast."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "realm-16",
+  "realmId": 16,
+  "stages": [
+    "Bhavani studies the new leaf opening near your foot. 'You arrived afraid and became curious. I noticed. The garden noticed first, but I am not jealous.'",
+    "You protect an imperfect creature from her perfection-pruning shears. She feeds it by hand and lets it teach her a shape she had never planned.",
+    "A recovered memory reveals that her former self founded the Stillborn. Bhavani is horrified by who she was and terrified that forgetting again would repeat her.",
+    "She offers you the pruning shears handle-first. 'You know I cannot grow honestly by hiding every ugly root.' She waits for your embrace before returning it.",
+    "Bhavani plants a cutting beside your pack. 'It will change. So will we. Let us keep meeting what grows.'"
+  ],
+  "dilemma": {
+    "title": "The Gardener Before the Garden",
+    "prompt": "Bhavani can integrate the crimes of her former self or remove that memory and preserve the joyful identity she grew afterward.",
+    "choices": [
+      {
+        "id": "integrate-past",
+        "label": "Keep the memory and answer for it",
+        "response": "Bhavani names her former actions before the villages. Some leave her garden forever; others stay to build restitution with her.",
+        "world": "Bhava's paradise gains painful honesty. The Stillborn lose their founding myth, and former victims enter the garden on their own terms.",
+        "pledge": "The pledge grows from a scarred tree Bhavani once pruned. She does not hide its damaged bark.",
+        "rumor": "Survivors respect your refusal of innocence; garden dwellers mourn the gentle stranger they lost to an ancient confession."
+      },
+      {
+        "id": "prune-memory",
+        "label": "Prune the memory and protect who she became",
+        "response": "You help Bhavani seal the memory in a fruit no one may eat. She remains kind, while every act of restitution happens without a public reason.",
+        "world": "Bhava keeps its joyful gardener and a secret poisoned fruit. The Stillborn collapse, though their victims receive no admission of guilt.",
+        "pledge": "The pledge blooms beautifully. Beneath it, the sealed fruit pulses once, and only you see Bhavani flinch.",
+        "rumor": "Garden families thank you for preserving their keeper; truth-seekers worry that your compassion cultivates beautiful ignorance."
+      }
+    ]
+  },
+  "scene": "Bhavani parts the living leaves of her bower and asks with open delight whether you want this night with her. Your yes draws her into a warm kiss. Moths brush past her vine-bound hair as she laughs into your embrace, and the bower folds gently around you both.",
+  "aftermath": "Bhavani brings breakfast in a leaf and lets you feed her the first bite. 'Receiving can be a kind of growing too,' she says, leaning happily against you."
+}

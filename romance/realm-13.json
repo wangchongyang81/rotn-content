@@ -1,0 +1,35 @@
+{
+  "id": "realm-13",
+  "realmId": 13,
+  "stages": [
+    "Gauri hears your argument with a mountain guard from her meditation. 'Your conviction is loud. Show me whether it can also be useful.'",
+    "You rescue an Extremist monk from a crevasse. Gauri watches him weep at being spared and gives him water before asking his name.",
+    "The rescued monk is her brother. Her master demands the old sentence for his crimes, insisting that balance cannot bend for family.",
+    "Gauri removes the center bead from her meditation cord. 'With you, I can hold compassion and judgment without pretending they weigh the same every day.'",
+    "She ties the center bead around your wrist. 'Not the middle because it is safe. The middle because every side matters here.'"
+  ],
+  "dilemma": {
+    "title": "The Brother Beyond the Middle",
+    "prompt": "Gauri's brother caused real harm and has genuinely repented. The master's sentence preserves impartial law; mercy creates room for change and suspicion of favoritism.",
+    "choices": [
+      {
+        "id": "spare-brother",
+        "label": "Offer guarded amnesty and lifelong restitution",
+        "response": "Gauri recuses herself and asks the victims to judge his proposed restitution. Her brother accepts their terms, including permanent exile from the summit.",
+        "world": "Shiva gains a restorative path for repentant Extremists. The mountain's peace becomes more humane and less administratively simple.",
+        "pledge": "Victims and penitents hold the pledge cord at equal distance. Gauri's brother stands at the far end, still included in the work.",
+        "rumor": "Pilgrims praise your measured mercy; hardliners accuse the offworlder of making family forgiveness a new privilege."
+      },
+      {
+        "id": "uphold-sentence",
+        "label": "Uphold the master's sentence",
+        "response": "Gauri refuses the exception. Her brother accepts exile into the dead glacier, and she carries his pack to the boundary herself.",
+        "world": "The Balance-Keepers preserve a reputation for impartiality. Repentant Extremists stop surrendering, fearing that change cannot alter judgment.",
+        "pledge": "The pledge is perfectly balanced and unbearably quiet. Gauri returns to the summit alone after the final bell.",
+        "rumor": "The order respects your impartiality; valley families whisper that you made balance colder than the crimes it judges."
+      }
+    ]
+  },
+  "scene": "Gauri leaves the meditation cord outside her chamber and meets you beside the warm spring. 'I want to fall out of balance with you, if you want it too.' Your yes draws her into a lingering kiss. She rests her brow against yours, laughing softly, and leads you behind the water's veil.",
+  "aftermath": "Gauri brings tea with one bead missing from her cord and no wish to replace it. 'This is also balance,' she says, leaning into your side."
+}

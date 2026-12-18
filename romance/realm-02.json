@@ -1,0 +1,35 @@
+{
+  "id": "realm-02",
+  "realmId": 2,
+  "stages": [
+    "Nila measures your shadow against the Fixed Star. 'The charts insist you should not exist. Do stop proving them inadequate while I work.'",
+    "You spend a cloudless night correcting lenses together. She falls asleep against your shoulder and, waking, chooses not to move. 'An anomalous result worth repeating.'",
+    "A hidden chart bears her sister's signature among the Unravelers. Nila has spent years trusting blood and data equally; now one accuses the other. She asks you to look before she acts.",
+    "Nila closes the observatory dome against the stars. 'You saw the contradiction and did not reduce me to it.' Her kiss is cautious, then certain when you answer.",
+    "She adds her sister's name and yours to a private chart drawn in silver. 'No destiny. Just the people I choose to navigate toward.'"
+  ],
+  "dilemma": {
+    "title": "Two Kinds of North",
+    "prompt": "Nila's sister helped plan the moving-star rite. Exposure may prevent disaster and condemn her; deception could save her and undermine every public chart.",
+    "choices": [
+      {
+        "id": "name-sister",
+        "label": "Reveal the chart and offer her sister a fair hearing",
+        "response": "Nila presents the evidence and refuses the Order's demand for a secret execution. Her sister testifies, the rite collapses, and truth survives because mercy accompanies it.",
+        "world": "The Unravelers fracture into fugitives and witnesses. Dhruva's charts remain trusted, with a new clause requiring every accused hand to be heard.",
+        "pledge": "The Star-Anchor Order chants the pledge while Nila's sister watches under guard. Nila never looks away from either responsibility.",
+        "rumor": "Astronomers respect your clean evidence; imprisoned Unravelers call you the offworlder who made confession safer than silence."
+      },
+      {
+        "id": "hide-sister",
+        "label": "Alter one chart and give her sister time to flee",
+        "response": "You help Nila move a single coordinate. The soldiers march toward empty ice while her sister escapes with the names of other coerced recruits.",
+        "world": "Dhruva is safe, but one official map is knowingly false. Nila keeps both versions, unable to abandon either her sister or the truth she compromised.",
+        "pledge": "The pledge rises beneath a sky only you and Nila fully know. She takes no comfort in easy absolution; she takes your hand and accepts the burden.",
+        "rumor": "Refugees praise your loyalty. Star-Anchor traditionalists sense an inconsistency and wonder which loyalty the offworlder would sacrifice next."
+      }
+    ]
+  },
+  "scene": "Nila folds away the last chart and removes the silver pins from her hair. 'I want tonight uncalculated. Do you?' When you say yes, she kisses you beside the warm telescope, her careful restraint giving way to soft, breathless laughter. Together you lower the observatory lights.",
+  "aftermath": "At dawn Nila leaves a blank space on her newest chart. 'For what cannot be predicted.' She sits close enough that your shoulders touch while the unmarked morning develops."
+}

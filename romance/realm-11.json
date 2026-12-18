@@ -1,0 +1,35 @@
+{
+  "id": "realm-11",
+  "realmId": 11,
+  "stages": [
+    "Nishitha offers you the dry half of her barge. 'Sit. The dead are excellent listeners, but their conversation has become repetitive.'",
+    "You light a lamp for someone you lost. She does not ask you to explain until you are ready; when you speak, she rows beneath a bridge so no one else can hear.",
+    "The Deep-Drowned offer a final vision of her sister in exchange for the district's guiding lamp. Nishitha has kept that lamp burning through years of grief.",
+    "She sets two dry cloaks beside the brazier. 'You made room for sorrow without trying to become its cure.' She lets you draw her close.",
+    "Nishitha hangs her sister's small lamp beside yours. 'Remembrance and return are different things. Tonight, I am choosing to return.'"
+  ],
+  "dilemma": {
+    "title": "The Lamp for the Dead",
+    "prompt": "One extinguished lamp would let Nishitha speak with her sister again. Keeping it lit protects living canal families and closes that final conversation forever.",
+    "choices": [
+      {
+        "id": "keep-lamp",
+        "label": "Keep the living lamps burning",
+        "response": "You sit beside her through the refusal. Nishitha names her sister aloud to every household she protects, giving memory a living audience instead of a drowned one.",
+        "world": "Mahinasa's canal districts form a nightly remembrance procession. Deep-Drowned recruiters lose their most persuasive bargain in the city.",
+        "pledge": "Hundreds of living lamps carry the pledge over black water. Nishitha's sister has one small place among them, not the whole flame.",
+        "rumor": "Canal families honor your loyalty to the living; the grieving wonder what you would sacrifice for one more moment with your own dead."
+      },
+      {
+        "id": "take-vision",
+        "label": "Trade one lamp for the final vision",
+        "response": "Nishitha enters the vision while you hold the boat against the current. She returns with her sister's last joke and a district that nearly drowned during her absence.",
+        "world": "The canal survives on borrowed lamps from another district. Nishitha is at peace, while the Deep-Drowned advertise that even a keeper eventually paid their price.",
+        "pledge": "The pledge burns beside one dark lamppost. Nishitha relights it afterward, but no one forgets the minutes the water came unchecked.",
+        "rumor": "The grieving understand your choice; canal parents ask why their safety became an acceptable fee for one keeper's farewell."
+      }
+    ]
+  },
+  "scene": "Nishitha draws the barge beneath its private awning and offers you both her hands. 'I would like warmth tonight, if you want it too.' Your yes brings her close. She kisses you among the quiet lamps, tentative then eager, and wraps a dry cloak around you both before easing the curtain shut.",
+  "aftermath": "At dawn, every lamp still burns. Nishitha laughs at the sight and rests her head against your shoulder. 'For once, the night did not take anything I wanted back.'"
+}

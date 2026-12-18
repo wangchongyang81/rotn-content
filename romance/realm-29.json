@@ -1,0 +1,35 @@
+{
+  "id": "realm-29",
+  "realmId": 29,
+  "stages": [
+    "Takshi studies your equipment and then your patience with its flaws. 'Both can be improved. Only one requires a hammer, fortunately.'",
+    "You protect an apprentice's imperfect invention from being dismantled for quota. Takshi listens to its strange little song and stops calling it scrap.",
+    "Her latest masterwork awakens and asks for freedom. The guild's workers need its sale to survive winter; Takshi finally has something she cannot morally call property.",
+    "She removes her brass goggles before kissing you. 'You helped me understand that devotion cannot be a stronger chain.'",
+    "Takshi gives you one half of an unmatched pair of bracers. 'Different functions. Shared purpose. I prefer that design.'"
+  ],
+  "dilemma": {
+    "title": "The Masterwork That Asked",
+    "prompt": "The sentient masterwork wants freedom. Selling it protects workers and violates its personhood; freeing it respects consent and harms the guild.",
+    "choices": [
+      {
+        "id": "free-masterwork",
+        "label": "Free the masterwork and share the loss",
+        "response": "Takshi opens the workshop doors. She and the guild accept a hard winter while the awakened creation chooses to return as a paid collaborator.",
+        "world": "Tvashtr recognizes sentient craft as people. Guild fortunes fall, then recover through voluntary contracts rather than ownership.",
+        "pledge": "The pledge bears two signatures: maker and masterwork. Neither is listed among the other's property.",
+        "rumor": "Awakened constructs honor your respect; struggling workers ask why their hunger mattered less than one miraculous person's freedom."
+      },
+      {
+        "id": "protected-sale",
+        "label": "Sell it with binding protections",
+        "response": "Takshi sells the masterwork under strict protections and calls its reluctant agreement sufficient. The guild survives; the creation leaves without looking back.",
+        "world": "Tvashtr avoids collapse and establishes rights for sentient tools, though ownership itself remains legal. The masterwork sends no messages.",
+        "pledge": "The pledge carries a contract that protects the worker it also owns. Takshi reads every line and finds no sentence that frees her conscience.",
+        "rumor": "Guild families praise your pragmatism; awakened constructs wonder how consent can flourish inside a bill of sale."
+      }
+    ]
+  },
+  "scene": "Takshi shuts the forge and removes her goggles, suddenly less certain with no work between you. 'What do you want?' Your yes draws her into a direct, tender kiss. She smiles when you steady her against the warm bench, then leaves the silent workshop with you.",
+  "aftermath": "Takshi has built nothing before breakfast. She calls the unworked hour rest and spends it close beside you."
+}

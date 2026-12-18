@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "rotn/romance",
+  "type": "object",
+  "required": ["id", "realmId", "stages", "dilemma", "scene", "aftermath"],
+  "additionalProperties": false,
+  "$defs": {
+    "choice": {
+      "type": "object",
+      "required": ["id", "label", "response", "world", "pledge", "rumor"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+        "label": { "type": "string", "minLength": 1 },
+        "response": { "type": "string", "minLength": 1 },
+        "world": { "type": "string", "minLength": 1 },
+        "pledge": { "type": "string", "minLength": 1 },
+        "rumor": { "type": "string", "minLength": 1 }
+      }
+    }
+  },
+  "properties": {
+    "id": { "type": "string", "pattern": "^realm-[0-9]{2}$" },
+    "realmId": { "type": "integer", "minimum": 1, "maximum": 33 },
+    "stages": { "type": "array", "items": { "type": "string", "minLength": 1 }, "minItems": 5, "maxItems": 5 },
+    "dilemma": {
+      "type": "object",
+      "required": ["title", "prompt", "choices"],
+      "additionalProperties": false,
+      "properties": {
+        "title": { "type": "string", "minLength": 1 },
+        "prompt": { "type": "string", "minLength": 1 },
+        "choices": { "type": "array", "items": { "$ref": "#/$defs/choice" }, "minItems": 2, "maxItems": 2 }
+      }
+    },
+    "scene": { "type": "string", "minLength": 1 },
+    "aftermath": { "type": "string", "minLength": 1 }
+  }
+}

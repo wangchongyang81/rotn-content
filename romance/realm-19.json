@@ -1,0 +1,35 @@
+{
+  "id": "realm-19",
+  "realmId": 19,
+  "stages": [
+    "Vrata tells you plainly that she finds you distracting. 'I have sworn honesty. You will have to endure the consequences of my integrity.'",
+    "You keep a small promise to a grieving child when breaking it would aid the realm. Vrata watches the child sleep safely and begins asking which vows make goodness possible.",
+    "Her dying teacher made her swear to punish every Forsworn without exception. A penitent broker now kneels before her, and mercy has acquired the weight of perjury.",
+    "Vrata closes her vow-book before kissing you. 'No oath extracted this. I chose it in the present tense.'",
+    "She writes a new vow with room for revision by mutual consent. 'A promise should protect the people who make it, including us.'"
+  ],
+  "dilemma": {
+    "title": "The Teacher's Last Command",
+    "prompt": "Keeping the deathbed vow honors Vrata's teacher and condemns a repentant person. Breaking it permits mercy and injures the trust on which her monastery stands.",
+    "choices": [
+      {
+        "id": "keep-vow",
+        "label": "Keep the vow and punish without cruelty",
+        "response": "Vrata passes the required sentence and personally makes it humane. The penitent lives in service, never pardoned, never humiliated.",
+        "world": "Dhrtavrata preserves the certainty of vows while creating a protected form of penance. Forsworn surrender more readily, knowing dignity survives judgment.",
+        "pledge": "The pledge rings through the old oath-wall. Vrata stands beside a prisoner whose life she spared but whose freedom she could not grant.",
+        "rumor": "Vow-Sworn honor your constancy; the forgiven ask whether mercy without freedom is merely a gentler prison."
+      },
+      {
+        "id": "break-vow",
+        "label": "Break the vow and choose repentance",
+        "response": "Vrata frees the penitent and nails her own broken oath to the monastery gate. She accepts the name Forsworn so another person can reclaim a life.",
+        "world": "The monastery splits between absolutists and reformers. Broken vows lose some power, while genuine repentance gains a public road home.",
+        "pledge": "The pledge does not ring until ordinary people, not priests, answer it. Vrata hears the difference and does not turn back.",
+        "rumor": "Penitents call you merciful; oath-keepers say you made every sacred promise contingent on private feeling."
+      }
+    ]
+  },
+  "scene": "Vrata leaves the vow-book on its highest shelf and asks for no promises at all. 'Only your honest wish, now.' Your yes brings her into a lingering kiss beneath the candle-hall. She leads you into a quiet side room, where you extinguish the last light together.",
+  "aftermath": "Vrata opens no book at breakfast. She asks what you want today and listens as though the answer matters more than any vow."
+}
